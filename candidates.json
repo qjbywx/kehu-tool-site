@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28 07:04:25",
+ "generated_at": "2026-11-29 06:34:20",
  "source": "duckduckgo",
- "count": 193,
- "new_count": 45,
- "pages_used": 100,
+ "count": 192,
+ "new_count": 1,
+ "pages_used": 57,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,62 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北三石电力设备有限公司",
-   "scope_hint": "嵌入式硬件招聘信息 智联招聘为您推荐15个嵌入式硬件2026年最新相关招聘信息，包含嵌入式硬件工程师、高级嵌入式硬件开发工程师、嵌入式开发助理等热门岗位，保定巴迪智能科技有限公司、河北三石电力设备有限公司、保定天威宝乾电力设备有限公司等优质企业，提供具备市场竞争力的薪酬 ...",
-   "source_url": "https://m.zhaopin.com/baoding/qianrushiyingjian/",
-   "bizline": "工业通信",
-   "keyword": "招聘-智联-摘要",
-   "first_seen": "2026-10-30",
-   "source_tag": "招聘-智联-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-10-30 05:04"
-   }
-  },
-  {
-   "name": "河北圣昊光电科技有限公司",
-   "scope_hint": "嵌入式软件开发工程师 7000-10000元 石家庄·裕华·宋营 3-5年 本科 河北圣昊光电科技有限公司 其它 300-499人 半导体/芯片 胡媛媛·人力资源部经理 高回复率 立即沟通",
-   "source_url": "https://www.zhaopin.com/sou/jl532/kwBL652PAV1U7MUJNMBNINK2QU10/p5",
-   "bizline": "工业通信",
-   "keyword": "招聘-智联-摘要",
-   "first_seen": "2026-10-30",
-   "source_tag": "招聘-智联-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": false,
-     "reason": "页面出现注销/吊销/停业等字样"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-10-30 05:04"
    }
   },
   {
@@ -5396,6 +5340,34 @@
      "reason": "来源页面可访问，双源佐证"
     },
     "checked_at": "2026-11-28 07:04"
+   }
+  },
+  {
+   "name": "河北光学公司",
+   "scope_hint": "找到 137 条河北光学公司名单， 名录按近一年人气排序， 今日上榜只统计Top1000上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 河北光学公司头部企业：中国乐凯、曼德热系统、中国电子科技集团公司第十三研究所、中瓷电子、德百康复医疗中心、诚志永华、圣昊光电 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/hebei/guangxue/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-11-29",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-11-29 06:34"
    }
   }
  ]
