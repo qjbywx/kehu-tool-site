@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29 06:34:20",
+ "generated_at": "2026-11-30 07:14:55",
  "source": "duckduckgo",
- "count": 192,
- "new_count": 1,
- "pages_used": 57,
+ "count": 194,
+ "new_count": 3,
+ "pages_used": 55,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,34 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北为信电子科技股份有限公司",
-   "scope_hint": "河北为信电子科技股份有限公司是专业从事电力系统自动化产品软、硬件研发、生产、销售、技术服务为一体的高新技术企业，双软企业，2016年成功挂牌新三板。 公司主研高低压电力二次控制类设备、通讯管理单元和系统软件开发（产品型号WXDK），高压侧变电站综合自动化系统、微机保护测控装置 ...",
-   "source_url": "https://www.zhaopin.com/jobdetail/CC290087415J00156794206.htm",
-   "bizline": "",
-   "keyword": "招聘-智联-摘要",
-   "first_seen": "2026-10-31",
-   "source_tag": "招聘-智联-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-10-31 04:51"
    }
   },
   {
@@ -5368,6 +5340,90 @@
      "reason": "搜索/名录来源 + 公司页面双源佐证"
     },
     "checked_at": "2026-11-29 06:34"
+   }
+  },
+  {
+   "name": "北京首佳讯通通信技术有限公司",
+   "scope_hint": "千兆双端口光纤网卡 在单个PCI Express* 插槽中应用2个千兆位光纤服务器网卡,可在插槽有限的服务器中应用两个高性能PCI Express* 1000BASE-SX,1000BASE-LX,1000BASE-TX网卡。凭借先进的服务器 特性，实现多千兆位可扩展性，延长 正常运行时间。",
+   "source_url": "http://www.shoujianet.com/chinese/products.asp?classid=39",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-11-30",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-11-30 07:14"
+   }
+  },
+  {
+   "name": "北京东大金智科技股份有限公司",
+   "scope_hint": "北京东大金智科技股份有限公司（简称东大金智）成立于 2005 年，总部位于北京市中关村科技园区昌平园，是北京市\"专精特新\"中小企业。公司在大数据中心、网络安全、工业安全、边缘计算、智能制造、工业互联网、工控等领域，深耕十多年，建立了研发、生产、销售、服务等各方面的高水平高 ...",
+   "source_url": "https://www.gkzhan.com/st186498/",
+   "bizline": "数据中心",
+   "keyword": "通用",
+   "first_seen": "2026-11-30",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-11-30 07:14"
+   }
+  },
+  {
+   "name": "「北京光纤生产」北京光纤生产公司",
+   "scope_hint": "顺企网「北京光纤生产」公司黄页，为您找到13家主营北京光纤生产的厂家和供应商，另有2个北京光纤生产相关产品，可查询公司地址、联系电话和主营业务，北京光纤生产企业可免费注册发布。",
+   "source_url": "https://b2b.11467.com/search/-53174eac51497ea4751f4ea7.htm",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-11-30",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-11-30 07:14"
    }
   }
  ]
