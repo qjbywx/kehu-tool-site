@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 15:10:55",
+ "generated_at": "2026-12-02 20:53:56",
  "source": "duckduckgo",
- "count": 197,
- "new_count": 7,
- "pages_used": 60,
+ "count": 193,
+ "new_count": 5,
+ "pages_used": 61,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,258 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北批发、货源、厂",
-   "scope_hint": "中国制造网为您找到 3474 条 河北 供应商和生产厂家，以及 河北 厂家的主营产品、经营模式、公司联系方式等详细信息。 您也可以借助相关 栏目寻找。 防水套管厂家 冷却塔厂家 玻璃钢厂家 等更多相关公司信息",
-   "source_url": "https://cn.made-in-china.com/SnamdwvTaxIz-gongsi-1.html",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "页面可访问，未见注销/吊销字样"
-    },
-    "d": {
-     "pass": true,
-     "reason": "来源页面可访问，双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "河北犇顶工业科技有限公司",
-   "scope_hint": "河北犇顶工业科技有限公司,位于河北省衡水市安平县河北省衡水市安平县高新技术产业开发区纬二路 21 号,是一家专注于车间设备、金属丝和网、护栏、安全网行业、主要提供车间隔离网、机器人围栏、电缆桥架产品的生产制造型企业。欢迎各界朋友莅临参观、指导和业务洽谈。",
-   "source_url": "https://bdfence.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "河北华卓金属丝网制品有限公司",
-   "scope_hint": "河北华卓金属丝网制品有限公司是不锈钢丝网，编织网，铜网的 生产制造厂家，竭诚为您提供全新 的锡青铜网平纹编织网屏蔽网，主动边坡防护网钢丝绳绞索网，不锈钢丝网国标304编织网等系列产品。",
-   "source_url": "https://huazhuosiw.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "河北骏顺丝网制品有限公司",
-   "scope_hint": "被动型环形网 环形防护网 被动防护网厂家 公司介绍 河北骏顺丝网制品有限公司位于中国丝网生产基地——河北省安平县，地理位置好，距离首都北京200公里，东临天津新港，西邻省会石家庄，交通条件极其便利。",
-   "source_url": "https://junshunsiwang.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "河北启烁电气科技有限公司",
-   "scope_hint": "河北启烁电气科技有限公司是智能站用交直流一体化电源系统，GZDW系列直流电源屏，UPS不间断电源的 生产制造厂家，竭诚为您提供全新 的UPS柜、电力UPS屏、电力UPS电源系统，UPS不间断电源、UPS日常维护、UPS维修，通信机房电源系统、-48V电源柜、-48V电源系统等系列产品。",
-   "source_url": "https://dpk13323109178.cn.made-in-china.com/",
-   "bizline": "数据中心",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "安平县普发丝网制品有限公司",
-   "scope_hint": "安平县普发丝网制品有限公司是电焊网，抹墙网，热镀锌电焊网的 生产制造厂家，竭诚为您提供全新 的河北厂家内外墙铁丝网小丝抹墙网工地抹灰网，供应济宁建筑批荡网假山造型电焊网外墙保温网粉墙网等系列产品。",
-   "source_url": "https://pufasiwang01.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "河北欧科丝网设备有限公司",
-   "scope_hint": "河北欧科丝网设备有限公司是约翰逊网焊接设备，绕丝管焊接设备，筛网焊接机的 生产制造厂家，竭诚为您提供全新 的石油基管直绕式筛管焊机，直绕型绕丝筛管设备，直绕式绕丝筛管设备，直绕型筛管机，欧科V1000型筛网机，绕丝筛管焊机等系列产品。",
-   "source_url": "https://hbouker.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "B2B-中国制造网",
-   "first_seen": "2026-11-02",
-   "source_tag": "B2B-中国制造网",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "北京中新创通信技术有限公司",
-   "scope_hint": "北京中新创通信技术有限公司位于北京，主要经营智能PDU、串口服务器、数据采集器、modbus网关、时间服务器。欢迎了解企业介绍、产品信息和联系方式。",
-   "source_url": "https://beijing0409515.11467.com/",
-   "bizline": "服务器/信创整机",
-   "keyword": "黄页-顺企",
-   "first_seen": "2026-11-02",
-   "source_tag": "黄页-顺企",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-02 05:15"
-   }
-  },
-  {
-   "name": "龙冠中基 (北京)网络信息技术有限公司",
-   "scope_hint": "龙冠中基(北京)网络信息技术有限公司位于北京，主要经营SDH/SMTP、PCM复用设备、PDH光端机、协议转换器、视频光端机。欢迎 ...",
-   "source_url": "https://beijing027698.11467.com/",
-   "bizline": "服务器/信创整机",
-   "keyword": "黄页-顺企",
-   "first_seen": "2026-11-02",
-   "source_tag": "黄页-顺企",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-02 05:15"
    }
   },
   {
@@ -5508,6 +5256,146 @@
      "reason": "来源页面可访问，双源佐证"
     },
     "checked_at": "2026-12-01 15:10"
+   }
+  },
+  {
+   "name": "天津寺冈电子有限公司",
+   "scope_hint": "顺企网天津整机、服务器厂家大全列表，包括天津市静文商贸有限公司、天津金全力电器科技有限公司、天津寺冈电子有限公司、天津天显科技有限公司等在内的2015家天津整机、服务器厂家的地址电话法人代表和联系电话等信息。",
+   "source_url": "https://www.11467.com/tianjin/search/8388.htm",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-02",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-02 20:53"
+   }
+  },
+  {
+   "name": "天津安盛达防火材料有限公司",
+   "scope_hint": "网站首页 关于我们 产品中心 新闻中心 资质荣誉 工程案例 联系我们 电话：022-27397589 手机：13001384755 电话：13302177119 手机：15822090289 网址：www.tjasd.com 版权所有：天津安盛达防火材料有限公司 工信部备案号： 津ICP备11001503号-2",
+   "source_url": "http://tjasd.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-02",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-02 20:53"
+   }
+  },
+  {
+   "name": "天津福尔佳防火材料有限公司",
+   "scope_hint": "哪些厂家比较知名 - 天津安盛达防火材料有限公司：位于西青区中北工业园，主营防火隔板、防火涂层板等，是国家级高新技术企业 。 - 天津福尔佳防火材料有限公司：位于河东区富民路，生产中高端防火板、氧化镁板，参与过天津国际贸易中心等工程 。 - 天津市宏越新材料有限公司：位于静海区 ...",
+   "source_url": "https://aiqicha.baidu.com/details/ugknowledge?id=62bc46b1f75b5d25c7e8cc5aec1c07c5",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-02",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-02 20:53"
+   }
+  },
+  {
+   "name": "天津市宏越新材料有限公司",
+   "scope_hint": "哪些厂家比较知名 - 天津安盛达防火材料有限公司：位于西青区中北工业园，主营防火隔板、防火涂层板等，是国家级高新技术企业 。 - 天津福尔佳防火材料有限公司：位于河东区富民路，生产中高端防火板、氧化镁板，参与过天津国际贸易中心等工程 。 - 天津市宏越新材料有限公司：位于静海区 ...",
+   "source_url": "https://aiqicha.baidu.com/details/ugknowledge?id=62bc46b1f75b5d25c7e8cc5aec1c07c5",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-02",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-02 20:53"
+   }
+  },
+  {
+   "name": "天津麦思卑斯建筑材料有限公司",
+   "scope_hint": "天津麦思卑斯建筑材料有限公司创立于二零零六年，总部位于天津市双港工业园区发港南路35号，是经验丰富提供室内隔断墙产品研发、设计、生产、销售和安装服务的经验丰富级企业；主营全钢防火隔断，装配式模块隔断，隐框玻璃隔断，钢铝隔断等系列办公隔断产品。公司目前主要系统产品MY ...",
+   "source_url": "http://tjmsbs.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-02",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-02 20:53"
    }
   }
  ]
