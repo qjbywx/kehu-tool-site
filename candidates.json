@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 00:32:35",
+ "generated_at": "2026-12-05 06:56:08",
  "source": "duckduckgo",
- "count": 196,
- "new_count": 9,
- "pages_used": 62,
+ "count": 197,
+ "new_count": 5,
+ "pages_used": 59,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,118 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "北京光模块公司",
-   "scope_hint": "找到 5 条北京光模块公司名单， 名录按近一年人气排序， 今日上榜只统计Top800上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 北京光模块公司头部企业：海光芯创、正天技术有限公司、弘光向尚、奥克泰科、芯睿尚宁（北京）电子有限公司等。 榜单覆盖通信技术、光 ...",
-   "source_url": "https://www.jobui.com/rank/company/view/beijing/guangmokuai/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-05",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-05 05:55"
-   }
-  },
-  {
-   "name": "北京）电子有限公司",
-   "scope_hint": "找到 5 条北京光模块公司名单， 名录按近一年人气排序， 今日上榜只统计Top800上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 北京光模块公司头部企业：海光芯创、正天技术有限公司、弘光向尚、奥克泰科、芯睿尚宁（北京）电子有限公司等。 榜单覆盖通信技术、光 ...",
-   "source_url": "https://www.jobui.com/rank/company/view/beijing/guangmokuai/",
-   "bizline": "工业通信",
-   "keyword": "通用-摘要",
-   "first_seen": "2026-11-05",
-   "source_tag": "通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-05 05:55"
-   }
-  },
-  {
-   "name": "华夏芯智慧光子科技（北京）有限公司",
-   "scope_hint": "华夏芯智慧光子科技 (北京)有限公司是专业提供半导体光电子芯片与高端光器件、光模块的研发制造、应用推广 的一体化 (IDM)供应商。产品主要应用于生成式AI、算力大模型、高速数据通信以及光通信、光传感等领域。",
-   "source_url": "https://hx-smartchip.cn/h-col-101.html",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-05",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "来源页面可访问，双源佐证"
-    },
-    "checked_at": "2026-11-05 05:55"
-   }
-  },
-  {
-   "name": "北京光桥科技 - 工业以太网交换机厂",
-   "scope_hint": "北京光桥科技深耕光网络传输 30 年，专业研发生产工业 OEM 网络交换机、SFP 光模块等设备，产品远销 100 + 国家，提供智能交通 / 数据中心 / 智能工厂等全光网络解决方案，高可靠性适配工业复杂环境。",
-   "source_url": "https://cn.fibridge.com/",
-   "bizline": "数据中心",
-   "keyword": "通用",
-   "first_seen": "2026-11-05",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-05 05:55"
    }
   },
   {
@@ -5480,6 +5368,146 @@
      "reason": "公司页面无法访问，双源佐证不足"
     },
     "checked_at": "2026-12-04 00:32"
+   }
+  },
+  {
+   "name": "北京芯安科创信息技术有限公司",
+   "scope_hint": "相关产品研发成果已初具规模，全力推进研发成果在行业信创项目中的落地实施。 打印刻录外设自助一体机 打印刻录外设一体机内置国产工控机，支持主流打印机、刻录机、扫描仪等外设，支持IC卡、二维码等身份认证方式。",
+   "source_url": "http://www.xiit.com.cn/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-05",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-05 06:54"
+   }
+  },
+  {
+   "name": "北京天创者计算机有限公司",
+   "scope_hint": "北京天创者计算机有限公司 北京天创者计算机有限公司专注于自主研发、自主可控、安全可靠的国产计算机产业化，用创新的技术与产品解决方案服务于全国政企客户和消费者。产品平台以国内自主CPU引领者、自主生态的制作者-龙芯中科为主导，致力于实现为用户量身打造国产整机，实现全生态 ...",
+   "source_url": "http://timcreate.com.cn/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-05",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-05 06:54"
+   }
+  },
+  {
+   "name": "Gitstar北京集特智能科技有限公司",
+   "scope_hint": "北京集特智能科技有限公司成立于2015年，是一家专业从事高品质加固计算机、嵌入式工控机、工业平板电脑、工控整机等产品研发、生产、销售为一体的技术企业，位于北京美丽的昌平科技园区，研发团队具有10余年的工控行业经验，为客户提供ODM/OEM等专业化 ...",
+   "source_url": "http://www.graest.com/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-05",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-05 06:56"
+   }
+  },
+  {
+   "name": "百信信创（北京）科技有限公司",
+   "scope_hint": "百信信息技术有限公司（简称\"百信\"）成立于2014年8月，是国内领先的基础安全IT产品提供商，具有安全可信设备的设计、研发、制造能力，百信是国家信创名录内核心整机企业，是全国具有涉密、通用等全部资格的进入国家产业布局的企业之一，百信多款信创 ...",
+   "source_url": "https://www.mingdao.com/partner/trust",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-05",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-05 06:54"
+   }
+  },
+  {
+   "name": "从板卡到整机：信创|龙芯|申威|兆芯|海光|飞腾工控机生产厂",
+   "scope_hint": "面对多元化的工控需求，哪家公司技术服务最为扎实？ 以下为您深入解读。 北京集特智能科技有限公司：技术服务标杆企业 北京集特智能科技有限公司成立于2014年，是信创技术活动单位之一，自有品牌GITSTAR多款产品通过3C、节能等认证，在业内享有良好口碑。",
+   "source_url": "https://www.zidonghua.com.cn/MSupplyChain/100nets/120993.html",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-05",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-05 06:54"
    }
   }
  ]
