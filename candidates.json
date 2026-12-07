@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 06:42:46",
+ "generated_at": "2026-12-07 07:12:43",
  "source": "duckduckgo",
- "count": 191,
- "new_count": 0,
- "pages_used": 51,
+ "count": 194,
+ "new_count": 7,
+ "pages_used": 59,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,118 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "专业的密码服务厂",
-   "scope_hint": "北京神州安付科技股份有限公司（简称神州安付）是一家专业从事信息安全密码产品研发生产,金融POS产品研发生产的国家级高新技术企业。公司通过银联卡受理终端产品企业认证、ISO9001:2015质量管理体系认证,CMMI3认证. 公司作为信息安全产品和解决方案提供商, 以密码技术为核心,推出了免改造的密码 ...",
-   "source_url": "https://www.szanfu.net/",
-   "bizline": "服务器/信创整机",
-   "keyword": "通用",
-   "first_seen": "2026-11-07",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-07 05:22"
-   }
-  },
-  {
-   "name": "三未信安科技股份有限公司",
-   "scope_hint": "三未信安科技股份有限公司 三未信安科技股份有限公司成立于2008年8月，总部位于北京，在山东设立有研发中心，并在上海、南京、广州、深圳、香港、新加坡等地成立子公司或分公司。",
-   "source_url": "https://www.sansec.com.cn/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-07",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-07 05:22"
-   }
-  },
-  {
-   "name": "透明加密 北京神州安付科技股份有限公司",
-   "scope_hint": "北京神州安付科技股份有限公司（简称神州安付）是一家专业从事信息安全密码产品研发生产,金融POS产品研发生产的国家级高新技术企业。公司通过银联卡受理终端产品企业认证、ISO9001:2015质量管理体系认证,CMMI3认证. 公司作为信息安全产品和解决方案提供商, 以密码技术为核心,推出了免改造的密码 ...",
-   "source_url": "https://www.szanfu.cn/list/67",
-   "bizline": "服务器/信创整机",
-   "keyword": "通用",
-   "first_seen": "2026-11-07",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": false,
-     "reason": "页面出现注销/吊销/停业等字样"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-07 05:22"
-   }
-  },
-  {
-   "name": "Ip载荷加密机-数盾信息科技股份有限公司",
-   "scope_hint": "IP载荷加密机 IP载荷加密机是由北京数盾信息科技有限公司自主研发的高性能密码设备，是加密安全网关的IP载荷模式，可以透明串接在用户网络环境中，不改变用户原有的网络拓扑和网络配置，加密通讯不增加网络开销，同时为网络通信传输的数据提供机密性、完整性、抗重放等安全服务，满足 ...",
-   "source_url": "https://www.shudun.com/product/11.html",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-07",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "来源页面可访问，双源佐证"
-    },
-    "checked_at": "2026-11-07 05:22"
    }
   },
   {
@@ -5340,6 +5228,202 @@
      "reason": "搜索/名录来源 + 公司页面双源佐证"
     },
     "checked_at": "2026-12-05 06:54"
+   }
+  },
+  {
+   "name": "天津吉诺科技有限公司",
+   "scope_hint": "天津吉诺工业智能科技有限公司 （总部） 地址：天津西青经济技术开发区赛达十支路9号 天津吉诺科技有限公司（静海厂区） 地址：天津静海经济开发区南区科技大道 电话：022-68277295/96/97/98 邮箱：sales@geneuo.com 官方公众号 视频号",
+   "source_url": "https://www.gsee-tech.cn/product/list-436.html",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津吉诺工业智能科技有限公司",
+   "scope_hint": "天津吉诺工业智能科技有限公司 （总部） 地址：天津西青经济技术开发区赛达十支路9号 天津吉诺科技有限公司（静海厂区） 地址：天津静海经济开发区南区科技大道 电话：022-68277295/96/97/98 邮箱：sales@geneuo.com 官方公众号 视频号",
+   "source_url": "https://www.gsee-tech.cn/product/list-436.html",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津交换机公司",
+   "scope_hint": "天津金光桥电信电子技术公司 175次浏览全年浏览 1次 规模： 50-99人 公司性质：民营公司 交换机 路由器 公共安全 综合布线 modem 收藏 近60天新增 2 家上榜企业 导出新增企业",
+   "source_url": "https://www.jobui.com/rank/company/view/tianjin/jiaohuanji/n-minying/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津市昊瑞特科技有限公司",
+   "scope_hint": "天津市昊瑞特科技有限公司专业从事工业智能4.0解决方案,交换机,设备控制线缆,高柔拖链线缆的生产和销售，欢迎来电咨询。",
+   "source_url": "http://www.tjhrtkj.com/supply/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津市双士达电子通讯设备有限公司",
+   "scope_hint": "天津市双士达电子通讯设备有限公司成立于1997年，伴随着中国信息技术的飞跃发展勃然而出!由15位IT界骨干组成的双士达公司注册于天津南开区，属信息技术领域的高科技企业，充满朝气、充满活力。经过20年的沉淀，公司积累了众多优化的整体通讯方案，培养了一批出色的工程师。 天津市双士达 ...",
+   "source_url": "http://www.tjssd.com/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津恒通通讯有限公司",
+   "scope_hint": "天津恒通通讯有限公司 公司简介 恒通通讯成立于2008年，主营业务为通信设备开发及销售、维修；货物及技术进出口；通信工程技术咨询、服务等。 公司致力于移动通信、工业局域网通信设备的研发和生产，产品覆盖通信电源、交换机、信号端口板卡等相关领域，并参与建设移动基站、工厂数据 ...",
+   "source_url": "https://www.tjhttx.net/?about/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "天津滨海新区三格电子科技有限公司",
+   "scope_hint": "顺企网天津传输、交换设备厂家大全列表，包括天津滨海新区三格电子科技有限公司、天津市握奇网络科技有限公司、天津同德龙科技有限公司、天津市盛成机械技术有限公司等在内的230家天津传输、交换设备厂家的地址电话法人代表和联系电话等信息。3页，当前显示第1页结果，按照产品多少和 ...",
+   "source_url": "https://www.11467.com/tianjin/search/8627.htm",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-07",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-07 07:12"
    }
   }
  ]
