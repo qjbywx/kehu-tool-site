@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 07:12:43",
+ "generated_at": "2026-12-08 10:27:16",
  "source": "duckduckgo",
- "count": 194,
- "new_count": 7,
- "pages_used": 59,
+ "count": 199,
+ "new_count": 5,
+ "pages_used": 58,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -5424,6 +5424,146 @@
      "reason": "公司页面无法访问，双源佐证不足"
     },
     "checked_at": "2026-12-07 07:12"
+   }
+  },
+  {
+   "name": "河北东森电子科技有限公司",
+   "scope_hint": "智能匹配 薪酬最高 最新发布 调试测试工程师 8000-10000元 射频测试 可靠性测试 环境测试 性能测试 石家庄·鹿泉·鹿泉经开区 经验不限 本科 河北东森电子科技有限公司 民营 100-299人 半导体/芯片 李艳丽·人事 高回复率 立即沟通",
+   "source_url": "https://www.zhaopin.com/sou/jl532/kwDL5ONL8/p1",
+   "bizline": "",
+   "keyword": "招聘-通用-摘要",
+   "first_seen": "2026-12-08",
+   "source_tag": "招聘-通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": false,
+     "reason": "页面出现注销/吊销/停业等字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-08 10:27"
+   }
+  },
+  {
+   "name": "河北华测检测服务有限公司",
+   "scope_hint": "智联招聘人才招聘网为求职者提供河北华测检测服务有限公司2026年最新招聘信息,多个岗位在线直招,薪资待遇一目了然,求职找工作找人才就上智联招聘!",
+   "source_url": "https://www.zhaopin.com/companydetail/CZ465710830.htm",
+   "bizline": "网络安全",
+   "keyword": "招聘-通用",
+   "first_seen": "2026-12-08",
+   "source_tag": "招聘-通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": false,
+     "reason": "页面出现注销/吊销/停业等字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-08 10:27"
+   }
+  },
+  {
+   "name": "「河北谱尼测试科技有限公司",
+   "scope_hint": "BOSS直聘为求职者提供2026年河北谱尼测试科技有限公司招聘信息，更有河北谱尼测试科技有限公司的品牌信息（河北谱尼测试）、公司简介、公司地址、产品介绍、公司环境、CEO高管资料以及在线的BOSS们，河北谱尼测试科技有限公司正在线直聘职位，找工作就登录BOSS直聘网站或APP，直接与Boss开聊吧!",
+   "source_url": "https://www.zhipin.com/companys/7ccd4e27453ab8221XJ63Nu5FFI~.html",
+   "bizline": "",
+   "keyword": "招聘-通用",
+   "first_seen": "2026-12-08",
+   "source_tag": "招聘-通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-08 10:27"
+   }
+  },
+  {
+   "name": "河北博森光电设备科技有限公司",
+   "scope_hint": "河北博森光电设备科技有限公司 Innovation · Code · Future 用技术驱动 你的 数字增长 以工程能力为核心，提供从产品研发到云端运维的一站式数字化解决方案，助力企业高效增长。",
+   "source_url": "https://boseneod.com/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-08",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-08 10:27"
+   }
+  },
+  {
+   "name": "盘古光电河北有限公司",
+   "scope_hint": "产品中心 Product Center 公司主导产品为:晶圆打标机、晶圆切割划槽机、生陶瓷激光打孔开腔机、熟陶瓷打孔切割机、激光清洗机、手套箱自动焊接机、镀金镀镍自动打标机，也包括其它半导体微电子激光、自动化及视觉检测测量设备。",
+   "source_url": "http://www.pglaser.cn/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-08",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-08 10:27"
    }
   }
  ]
