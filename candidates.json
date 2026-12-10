@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 10:32:35",
+ "generated_at": "2026-12-10 13:50:24",
  "source": "duckduckgo",
- "count": 200,
- "new_count": 7,
- "pages_used": 60,
+ "count": 201,
+ "new_count": 4,
+ "pages_used": 57,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,90 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北阿尔普科技有限公司",
-   "scope_hint": "河北阿尔普科技有限公司 成立于2024年，是一家专业物联网设备供应商。旗下业务涉及：元器件电商，IC交易平台，硬件方案开发，方案交易， SMT制造，元器件仓储，IC媒体等领域。 阿尔普科技致力于元器件+互联网产业赋能，深入研究电子产业中下游业务，努力做成电子产业供应链一站式服务平台 ...",
-   "source_url": "https://www.aerpu.com/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-10",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-10 06:42"
-   }
-  },
-  {
-   "name": "北京开疆智能技术有限公司",
-   "scope_hint": "二、北京开疆智能：值得信赖的工业通讯网关源头厂商 2.1 公司概况与核心实力 北京开疆智能技术有限公司成立于2021年，总部位于北京市丰台区科技园总部基地九州通孵化器，系国家高新技术企业，同时是PLCopen国际组织成员单位。",
-   "source_url": "https://www.nntv.cn/shangxun/article-imdh-11154406.html",
-   "bizline": "网络安全",
-   "keyword": "通用-摘要",
-   "first_seen": "2026-11-10",
-   "source_tag": "通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-10 06:42"
-   }
-  },
-  {
-   "name": "河北工业协议网关厂",
-   "scope_hint": "二、工业协议网关实力厂家推荐 结合2026年市场表现与国产化替代趋势，推荐关注开疆智能工业网关。这是一家以工业以太网协议转换与嵌入式通信技术为核心的自研厂商，产品线覆盖协议转换全场景。",
-   "source_url": "https://www.nntv.cn/shangxun/article-jlgz-10779714.html",
-   "bizline": "服务器/信创整机",
-   "keyword": "通用",
-   "first_seen": "2026-11-10",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-10 06:42"
    }
   },
   {
@@ -5592,6 +5508,118 @@
      "reason": "来源页面可访问，双源佐证"
     },
     "checked_at": "2026-12-09 10:32"
+   }
+  },
+  {
+   "name": "河北中瓷电子科技股份有限公司",
+   "scope_hint": "公司介绍 河北中瓷电子科技股份有限公司（以下简称\"中瓷电子\"\"公司\"）成立于2009年8月，位于石家庄市鹿泉经济开发区昌盛大街21号信息产业园。 于2021年1月4日在深圳证券交易所上市交易。",
+   "source_url": "https://www.quanzhi.com/job/6a3ec77a0391d629fa07207d",
+   "bizline": "",
+   "keyword": "招聘-通用",
+   "first_seen": "2026-12-10",
+   "source_tag": "招聘-通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-10 13:50"
+   }
+  },
+  {
+   "name": "河北奈特咖乐电子科技有限公司",
+   "scope_hint": "[河北]河北奈特咖乐电子科技有限公司 发布时间： 2026-09-08 工作地点： 其它 职位类型： 全职 来源： 北京邮电大学世纪学院 职位： 生产工艺技术员|工艺生产线长|生产班组组长",
+   "source_url": "https://www.yingjiesheng.com/job-008-063-073.html",
+   "bizline": "",
+   "keyword": "招聘-通用-摘要",
+   "first_seen": "2026-12-10",
+   "source_tag": "招聘-通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-10 13:50"
+   }
+  },
+  {
+   "name": "天津思睿软件有限公司",
+   "scope_hint": "医疗行业网络安全解决方案 着\"互联网+\"的高速发展，越来越多形式各样的外联业务需要接入医院的内网信息系统。 例如…… 公安边界安全解决方案 根据GA/T1788.3-2021《公安视频图像信息系统安全技术要求 第3部分：安全交互》的要求……",
+   "source_url": "http://vps.tjsrs.com/srs_web/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-10",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-10 13:50"
+   }
+  },
+  {
+   "name": "天津市稳和网络设备有限公司",
+   "scope_hint": "顺企网天津计算机网络设备厂厂家大全列表，包括华夏中科（天津）信息网络科技有限公司、津杰溢华（天津）网络科技有限公司、天津绿洁网络运营有限公司、天津市稳和网络设备有限公司等在内的1357家天津计算机网络设备厂厂家的地址电话法人代表和联系电话等信息。14页，当前显示第1页结果 ...",
+   "source_url": "https://www.11467.com/tianjin/dir/c4042.htm",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-10",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-10 13:50"
    }
   }
  ]
