@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 13:50:24",
+ "generated_at": "2026-12-11 14:22:10",
  "source": "duckduckgo",
- "count": 201,
- "new_count": 4,
- "pages_used": 57,
+ "count": 206,
+ "new_count": 16,
+ "pages_used": 71,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,314 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "天津海瑞电子科技有限公司",
-   "scope_hint": "硬件研发工程师 10000元以上 【天津海瑞电子科技有限公司】 发布时间：2026-03-16 浏览量：2176 工作地域：天津市 职位类别：其他专业技术人员 学历要求：硕士 招聘人数： 5-8人",
-   "source_url": "https://career.hebut.edu.cn/correcruit/content/id/75710.html",
-   "bizline": "",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "天津商科数控技术股份有限公司",
-   "scope_hint": "首页>> 企业招聘信息 10000元以上 硬件研发工程师 天津商科数控技术股份有限公司 发布时间：2025-09-15 浏览量：3737 工作地域： 天津市 职位类别： 工程技术人员 学历要求： 硕士 招聘人数： 5",
-   "source_url": "https://career.hebut.edu.cn/home/correcruit/content/id/69747.html",
-   "bizline": "",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "天津电气科学研究院有限公司",
-   "scope_hint": "天津电气科学研究院有限公司天津招聘硬件研发工程师岗位，薪资11-12k,天津电气科学研究院有限公司公司规模500-999人,岗位要求硕士学历，3-5年相关经验，加入天津电气科学研究院有限公司共同成长。立即在猎聘投递简历，祝你顺利获得天津电气科学研究院有限公司硬件研发工程师职位!",
-   "source_url": "https://www.liepin.com/job/1985039111.shtml",
-   "bizline": "",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北三知电力工程设计有限公司",
-   "scope_hint": "结构设计师 7-10k 本科 1-3年 河北-石家庄市 职责描述： 负责光伏支架结构设计、光伏项目管理等相关工作。 任职要求： 1、全日制大学本科及以上院校新能源科学与工程、土木工程、岩 河北三知电力工程设计有限公司 1-50人 立即沟通 投递简历 11-10",
-   "source_url": "https://www.zhupinhr.com/zhaopin/shijiazhuang-f342-c621/",
-   "bizline": "",
-   "keyword": "招聘-通用-摘要",
-   "first_seen": "2026-11-11",
-   "source_tag": "招聘-通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北岚旭电子科技有限公司",
-   "scope_hint": "工业以太网产品系列包括：工业级光纤收发器、工业级以太网光纤交换机、工业级数据光端机；网络与通讯产品系列包括：10/100光纤收发器、千兆光纤收发器、10/100/1000M光纤收发器,PDH光端机、协议转换器等多种产品。",
-   "source_url": "https://www.lx-tech.cn/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "页面可访问，未见注销/吊销字样"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北华博电子科技有限公司",
-   "scope_hint": "顺企网石家庄交换机厂家大全列表，包括河北华博电子科技有限公司、河北华天伟业技术有限公司、石家庄银峰科技有限公司、河北盛渤电子科技有限公司等在内的26家石家庄交换机厂家的地址电话法人代表和联系电话等信息。1页，当前显示第1页结果，按照产品多少和注册时间排名",
-   "source_url": "https://www.11467.com/shijiazhuang/search/8441.htm",
-   "bizline": "工业通信",
-   "keyword": "通用-摘要",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北盛渤电子科技有限公司",
-   "scope_hint": "顺企网石家庄交换机厂家大全列表，包括河北华博电子科技有限公司、河北华天伟业技术有限公司、石家庄银峰科技有限公司、河北盛渤电子科技有限公司等在内的26家石家庄交换机厂家的地址电话法人代表和联系电话等信息。1页，当前显示第1页结果，按照产品多少和注册时间排名",
-   "source_url": "https://www.11467.com/shijiazhuang/search/8441.htm",
-   "bizline": "工业通信",
-   "keyword": "通用-摘要",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北达明信息技术有限公司",
-   "scope_hint": "河北达明信息技术有限公司，成立于2016年，是一家专注于工业通信产品的代理商、服务商。主要代理销售网络设备，工业交换机、工业电源、蓄电池等产品。 达明信息核心成员来自于有近20年工业通信领域和数据通信大厂工作经验，在交通行业、工业自动化、数据通讯领域有着深厚的行业经验 ...",
-   "source_url": "https://u3551908.b2b.huangye88.com/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北众沃电力科技有限公司",
-   "scope_hint": "关于我们 / About us 河北众沃电力科技有限公司成立于2022年，注册资本2000万，是一家以生产和经营配电开关控制设备制造，配电开关控制设备销售，配电开关控制设备研发，信息技术咨询服务的生产研发企业。",
-   "source_url": "https://hbzwdl.com/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "福升威尔（河北）智能控制技术有限公司",
-   "scope_hint": "福升威尔（河北）智能控制技术有限公司是无风扇工业计算机，嵌入式工业计算机，工业平板电脑的 生产制造厂家，竭诚为您提供全新 的工控机WIPC-7110双网多串口1U上架式，福升威尔WIPC-8281DP 上架式无风扇工控机，WIPC-7261 无风扇工控机 2U上架式等系列产品。",
-   "source_url": "https://fswe-hb2024.cn.made-in-china.com/",
-   "bizline": "服务器/信创整机",
-   "keyword": "通用",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
-   }
-  },
-  {
-   "name": "河北）智能控制技术有限公司",
-   "scope_hint": "福升威尔（河北）智能控制技术有限公司是无风扇工业计算机，嵌入式工业计算机，工业平板电脑的 生产制造厂家，竭诚为您提供全新 的工控机WIPC-7110双网多串口1U上架式，福升威尔WIPC-8281DP 上架式无风扇工控机，WIPC-7261 无风扇工控机 2U上架式等系列产品。",
-   "source_url": "https://fswe-hb2024.cn.made-in-china.com/",
-   "bizline": "服务器/信创整机",
-   "keyword": "通用-摘要",
-   "first_seen": "2026-11-11",
-   "source_tag": "通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-11 05:29"
    }
   },
   {
@@ -5620,6 +5312,454 @@
      "reason": "公司页面无法访问，双源佐证不足"
     },
     "checked_at": "2026-12-10 13:50"
+   }
+  },
+  {
+   "name": "保定飞凌嵌入式技术有限公司",
+   "scope_hint": "招聘信息 硬件研发工程师 8000-10000元 保定飞凌嵌入式技术有限公司 投递简历 工作地域： 河北省 职位类别： 其他专业技术人员 学历要求： 本科在学 招聘人数： 5人 发布时间：2026-09-17 * 专业要求： 电子信息工程、自动化、物联网、测控技术、通信工程等相关专业",
+   "source_url": "https://jobs.tiangong.edu.cn/correcruit/content/id/56200.html",
+   "bizline": "工业通信",
+   "keyword": "招聘-通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "招聘-通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京金华博通信息技术有限公司",
+   "scope_hint": "顺企网北京防火墙厂家大全列表，包括北京金华博通信息技术有限公司、北京世纪通拓科技有限公司、北京泰和永安科技有限公司、国源天顺安全服务有限公司等在内的267家北京防火墙厂家的地址电话法人代表和联系电话等信息。3页，当前显示第1页结果，按照产品多少和注册时间排名",
+   "source_url": "https://www.11467.com/beijing/search/8437.htm",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京永固炜业工贸有限公司",
+   "scope_hint": "北京永固炜业工贸有限公司始创于1996年，是一家专业从事防火门、防火卷帘门、防盗门、防爆门窗、大玻璃防火门等系列产品开发、生产、销售、施工、售后及服务于一体的大型生产企业。",
+   "source_url": "http://www.yonggu99.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京振尔门业有限公司",
+   "scope_hint": "关于我们 About Us 北京振尔门业有限公司是一家致力于智能自动化系统研发、整体门面设计、生产、销售、安装及售后服务于一体的专业服务商。",
+   "source_url": "http://www.bjfiredoor.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京防火门厂",
+   "scope_hint": "阿里巴巴为您找到78条关于北京防火门生产商的工商注册年份、员工人数、年营业额、信用记录、主营产品、相关北京防火门产品的供求信息、交易记录等企业详情。",
+   "source_url": "https://www.1688.com/gongsi/-B1B1BEA9B7C0BBF0C3C5B3A7BCD2.html",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "灵达科技（天津）有限公司",
+   "scope_hint": "在信息时代，数据的流动与存储是企业运转的命脉。灵达科技（天津）有限公司，作为服务器核心部件的领军者，始终致力于提供领先的硬件解决方案，助力客户构建高效、安全的数据管理基石。 我们的产品线涵盖高性能HBA卡、RAID卡、网卡，以及Expander芯片与PCIe Switch芯片，全面满足数据存储、传输 ...",
+   "source_url": "https://www.linkdatatechnology.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津立孚光电科技股份有限公司",
+   "scope_hint": "天津立孚光电科技股份有限公司成立于1994年11月，地处天津市中国四大木版画之一杨柳青年画的原产地和清末爱国武术家\"精武大侠\"霍元甲故乡 - 西青经济开发区，是国内较早专业从事研究、开发、生产和销售光纤光缆和铜缆及其通信设备产品的国家高新技术企业。",
+   "source_url": "http://www.lfoc.com.cn/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津光纤公司",
+   "scope_hint": "找到 23 条天津光纤公司名单， 名录按近一年人气排序， 今日上榜只统计Top500上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 天津光纤公司头部企业：天津德力仪器设备有限公司、善测（天津）科技有限公司、天津新星科能源技术有限公司、天津天成光电技术有限公司 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/tianjin/guangxian/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津德力仪器设备有限公司",
+   "scope_hint": "找到 23 条天津光纤公司名单， 名录按近一年人气排序， 今日上榜只统计Top500上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 天津光纤公司头部企业：天津德力仪器设备有限公司、善测（天津）科技有限公司、天津新星科能源技术有限公司、天津天成光电技术有限公司 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/tianjin/guangxian/",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津新星科能源技术有限公司",
+   "scope_hint": "找到 23 条天津光纤公司名单， 名录按近一年人气排序， 今日上榜只统计Top500上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 天津光纤公司头部企业：天津德力仪器设备有限公司、善测（天津）科技有限公司、天津新星科能源技术有限公司、天津天成光电技术有限公司 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/tianjin/guangxian/",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津天成光电技术有限公司",
+   "scope_hint": "找到 23 条天津光纤公司名单， 名录按近一年人气排序， 今日上榜只统计Top500上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 天津光纤公司头部企业：天津德力仪器设备有限公司、善测（天津）科技有限公司、天津新星科能源技术有限公司、天津天成光电技术有限公司 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/tianjin/guangxian/",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津光纤网卡贸易公司",
+   "scope_hint": "维库电子市场网天津光纤网卡市场是全球最大最专业的天津光纤网卡网上交易市场,这里有我们为您精选的天津光纤网卡工厂、制造商，经销商、出口商供应信息, 厂家黄页,行业资讯,市场行情等。维库电子市场网是连系经销商与生产厂家、沟通国内与海外电子市场的纽带，是您从事采购商业活动的 ...",
+   "source_url": "https://product.dzsc.com/product/file1282_sxp24.html",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津光纤网卡工厂",
+   "scope_hint": "维库电子市场网天津光纤网卡市场是全球最大最专业的天津光纤网卡网上交易市场,这里有我们为您精选的天津光纤网卡工厂、制造商，经销商、出口商供应信息, 厂家黄页,行业资讯,市场行情等。维库电子市场网是连系经销商与生产厂家、沟通国内与海外电子市场的纽带，是您从事采购商业活动的 ...",
+   "source_url": "https://product.dzsc.com/product/file1282_sxp24.html",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "天津三上科技发展有限公司",
+   "scope_hint": "天津三上科技发展有限公司生产基地坐落于\"渤海明珠\"天津，运营中心坐落于京津走廊—廊坊。公司在深海、光电领域；特种机械领域；管道施工机械领域拥有资深的专业技术团队。",
+   "source_url": "http://www.tech-3s.cn/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "耕末（北京）科技有限公司",
+   "scope_hint": "工业总线网关 · 关于我们 耕末 (北京)科技有限公司 (COMMR AUTO)专注工业互联，以自主知识产权的工业总线网关、远程IO模块、嵌入式模块服务设备制造商与系统集成商，十余年技术积累，产品应用于冶金、风电、光伏等数十个行业。",
+   "source_url": "https://commrauto.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京艾络科技有限公司",
+   "scope_hint": "公司介绍 北京艾络科技有限公司,位于北京市北京市朝阳区新北路甲1号,是一家专注于其它电子元器件行业、主要提供网关产品的生产制造型企业。 欢迎各界朋友莅临参观、指导和业务洽谈。",
+   "source_url": "https://ailuokeji.cn.made-in-china.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-11",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-11 14:22"
    }
   }
  ]
