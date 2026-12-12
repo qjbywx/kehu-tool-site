@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 14:22:10",
+ "generated_at": "2026-12-12 14:15:02",
  "source": "duckduckgo",
- "count": 206,
- "new_count": 16,
- "pages_used": 71,
+ "count": 207,
+ "new_count": 3,
+ "pages_used": 55,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,62 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "北京沐钧科技有限公司",
-   "scope_hint": "沐钧科技工业网关 专注工业智能网关的研发生产 提供工业通讯的整体解决方案 Professional Stable Comprehensive Solutions",
-   "source_url": "https://www.wkgywg.cn/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-12",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-12 06:35"
-   }
-  },
-  {
-   "name": "北京微控工业网关技术有限公司",
-   "scope_hint": "公司介绍 北京微控工业网关技术有限公司,位于北京市北京市昌平区北京市昌平区回龙观镇科星西路106号院美唐花园2号楼508,是一家专注于电气控制系统、节电设备行业、主要提供网关、组态软件、通讯管理机、协议转换器产品的生产制造型企业。",
-   "source_url": "https://pangrongdong.cn.made-in-china.com/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-12",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-12 06:33"
    }
   },
   {
@@ -5760,6 +5704,90 @@
      "reason": "搜索/名录来源 + 公司页面双源佐证"
     },
     "checked_at": "2026-12-11 14:22"
+   }
+  },
+  {
+   "name": "北京龙鼎瑞通机电设备有限公司",
+   "scope_hint": "依托平台大数据，经评测选出2026年河北道闸十大厂家排行榜，道闸厂家前十名分别是：饶阳县轩朗丝网制品有限公司、南京财门麒麟智能科技有限公司、北京龙鼎瑞通机电设备有限公司、鹿泉区道闸杆业交通设施材料店（个体工商户）、杭州中安门业有限公司、东莞市金盛电动门科技有限公司 ...",
+   "source_url": "https://b2bdata.baidu.com/rank/hebei/automotive-parts-accessories/parking-lot-equipment/road-barrier",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-12",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-12 14:15"
+   }
+  },
+  {
+   "name": "河北鹏荣智能科技有限公司",
+   "scope_hint": "依托平台大数据，经评测选出2026年河北道闸十大厂家排行榜，道闸厂家前十名分别是：河北鹏荣智能科技有限公司、河北黄尚智能科技有限公司、石家庄保禄科技有限公司、河北门道金属制品有限公司、石家庄龙安智能科技有限公司、鹿泉区道闸杆业交通设施材料店（个体工商户）、河北门道科技 ...",
+   "source_url": "https://b2bdata.baidu.com/rank/hebei/automotive-parts-accessories/parking-lot-equipment/road-barrierstreet-isolation-fence",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-12",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-12 14:15"
+   }
+  },
+  {
+   "name": "河北黄尚智能科技有限公司",
+   "scope_hint": "依托平台大数据，经评测选出2026年河北道闸十大厂家排行榜，道闸厂家前十名分别是：河北鹏荣智能科技有限公司、河北黄尚智能科技有限公司、石家庄保禄科技有限公司、河北门道金属制品有限公司、石家庄龙安智能科技有限公司、鹿泉区道闸杆业交通设施材料店（个体工商户）、河北门道科技 ...",
+   "source_url": "https://b2bdata.baidu.com/rank/hebei/automotive-parts-accessories/parking-lot-equipment/road-barrierstreet-isolation-fence",
+   "bizline": "网络安全",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-12",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-12 14:15"
    }
   }
  ]
