@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 14:15:02",
+ "generated_at": "2026-12-13 12:34:49",
  "source": "duckduckgo",
- "count": 207,
+ "count": 210,
  "new_count": 3,
- "pages_used": 55,
+ "pages_used": 57,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -5788,6 +5788,90 @@
      "reason": "搜索/名录来源 + 公司页面双源佐证"
     },
     "checked_at": "2026-12-12 14:15"
+   }
+  },
+  {
+   "name": "北京嵌入式公司",
+   "scope_hint": "找到 176 条 北京嵌入式公司，名录按近期招聘需求排序，榜单每天更新，北京嵌入式公司招聘规模榜：中科软、经纬恒润、软通动力、北京电控集成电路制造有限责任公司、施耐德、中科院自动化研究所、海博思创、传神语联、慧博云通、飞腾等。榜单覆盖嵌入式软件开发、嵌入式硬件设计、嵌入式 ...",
+   "source_url": "https://www.jobui.com/rank/company/jobs/beijing/qianrushi/",
+   "bizline": "工业通信",
+   "keyword": "招聘-通用",
+   "first_seen": "2026-12-13",
+   "source_tag": "招聘-通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-13 12:34"
+   }
+  },
+  {
+   "name": "北京电控集成电路制造有限责任公司",
+   "scope_hint": "找到 176 条 北京嵌入式公司，名录按近期招聘需求排序，榜单每天更新，北京嵌入式公司招聘规模榜：中科软、经纬恒润、软通动力、北京电控集成电路制造有限责任公司、施耐德、中科院自动化研究所、海博思创、传神语联、慧博云通、飞腾等。榜单覆盖嵌入式软件开发、嵌入式硬件设计、嵌入式 ...",
+   "source_url": "https://www.jobui.com/rank/company/jobs/beijing/qianrushi/",
+   "bizline": "工业通信",
+   "keyword": "招聘-通用-摘要",
+   "first_seen": "2026-12-13",
+   "source_tag": "招聘-通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-13 12:34"
+   }
+  },
+  {
+   "name": "河北天硕机械有限公司",
+   "scope_hint": "河北天硕机械有限公司，成立于2006年12月，拥有国际一流、国内领先的各种精密加工设备120 多台（套），主要研发制造铁路、化工、机械设备、非标设备及压力容器，公司加工的产品主要应用于高铁城铁、磁悬浮列车、航空航天、石油化工、架桥水电等众多领域，种类达300余种。 公司致力于建成负 ...",
+   "source_url": "http://www.tianshuojixie.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-13",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-13 12:34"
    }
   }
  ]
