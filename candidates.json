@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13 12:34:49",
+ "generated_at": "2026-12-14 13:17:34",
  "source": "duckduckgo",
- "count": 210,
- "new_count": 3,
- "pages_used": 57,
+ "count": 222,
+ "new_count": 17,
+ "pages_used": 71,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,146 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "光端机生产厂",
-   "scope_hint": "北京华创视通 (www.hcstcom.com.cn)10年经验研发生产-视频光端机,DVI光端机,HDMI光端机,SDI光端机,ASI光端机,工业交换机,工业级交换机,,poe工业交换机等通信网络设备生产厂家,数字光端机等各种光端机应用区域已遍布全国各地，产品出口到欧洲，中东，东南亚和非洲等 ...",
-   "source_url": "http://www.hcstcom.com/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-14",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-14 05:43"
-   }
-  },
-  {
-   "name": "北京红门伟业信息技术有限公司",
-   "scope_hint": "北京红门伟业信息技术有限公司成立于2002年，注册于中关村科技园区的高科技企业。公司一直致力于数据通信、光通信、集成电路等领域设计与研发。主要产品有电话光端机、光纤收发器、协议转换器、PDH光端机和视频光端机等。主要商标有humanity、红脉、视尔。",
-   "source_url": "https://www.hm-it.com/",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-14",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-14 05:43"
-   }
-  },
-  {
-   "name": "北京森润达世纪信息技术有限公司",
-   "scope_hint": "北京森润达世纪信息技术有限公司是一家专注于光纤通信传输设备的高新技术企业。从事非压缩高清光端机、视频光端机、音视频光端机、HDMI光端机、DVI光端机、VGA光端机、SDI光端机、视频会议、网络直播、视频监控、校园直播、远程培训等光纤通讯产品的技术服务和产品营销。并为行业用户提供 ...",
-   "source_url": "http://www.srdit.com/product_category/gqgdj1080p",
-   "bizline": "工业通信",
-   "keyword": "通用",
-   "first_seen": "2026-11-14",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-14 05:43"
-   }
-  },
-  {
-   "name": "欢迎浏览北京奇正智达高科技有限公司",
-   "scope_hint": "关于我们 -- 北京奇正智达高科技有限公司成立于2004年，长期致力于为客户提供高效、稳定、优质的网络产品解决方案。 是Silicom 的中国代理。 -- 1G/10G/40G高性能网卡，内置/外置光电bypass，Intel加速卡，高速SFP+光纤模块。",
-   "source_url": "http://silicom-china.com/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-14",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-14 05:43"
-   }
-  },
-  {
-   "name": "铵泰克（北京）科技有限公司",
-   "scope_hint": "基于intel、网迅、沐创、FPGA研发的千兆、万兆、隔离网卡，可以在网络安全产品上实现网络端口的数量及性能提升。",
-   "source_url": "http://www.tectec.com.cn/product.php?cid=31",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-14",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-14 05:43"
    }
   },
   {
@@ -5872,6 +5732,482 @@
      "reason": "搜索/名录来源 + 公司页面双源佐证"
     },
     "checked_at": "2026-12-13 12:34"
+   }
+  },
+  {
+   "name": "河北融芯智造科技有限公司",
+   "scope_hint": "河北融芯智造科技有限公司 融芯智造致力于产品品质可靠性的提升，集智能系统和自动化设备、科学管理为一体。实现产品品质的可保障性、可追溯性、交期时效可控性为目的。 主要承接新老客户 SMT 焊接，OEM 加工，PCBA 代工，精细 SMT 贴片加工，高精密电路板焊接，BGA 焊接与维修，电子产品组装 ...",
+   "source_url": "http://rongxinzhizao.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北代加工/Oem公司",
+   "scope_hint": "河北代加工/OEM公司有哪些？ 河北代加工/OEM公司名录：中信戴卡、圣昊光电、欧伏电气、河北永洋特钢、御芝林、沧州海旺达特种集装箱制造有限公司、衡水夸克生物科技有限公司、仁合益康集团有限公司、明达线缆集团、唐山梦牌瓷业有限公司等。",
+   "source_url": "https://www.jobui.com/rank/company/view/hebei/daijiagong/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "汉通（沧州）电子有限公司",
+   "scope_hint": "汉通电子于2017年响应国家号召北京产业外迁，迁入河北省沧州高新区，主要服务于军事工业、航空航天、工业控制、仪器仪表、网络通信、汽车电子、生物医疗、智能科技等行业，厂房面积10000平方米，生产制造、技术研发服务团队。",
+   "source_url": "http://www.ht-oem.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "石家庄oem公司",
+   "scope_hint": "石家庄OEM公司有哪些？石家庄OEM公司排行榜：仁合益康集团有限公司、河北向阳电子集团有限公司、河北合纵电子技术有限公司、彤博士健康产业河北有限公司、源润保健用品、石家庄市北极人电器有限公司、多美斯、玄尊（河北）医疗科技有限公司、河北初元食品有限公司、河北众帮生物科技有限 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/shijiazhuang/oem/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北向阳电子集团有限公司",
+   "scope_hint": "石家庄OEM公司有哪些？石家庄OEM公司排行榜：仁合益康集团有限公司、河北向阳电子集团有限公司、河北合纵电子技术有限公司、彤博士健康产业河北有限公司、源润保健用品、石家庄市北极人电器有限公司、多美斯、玄尊（河北）医疗科技有限公司、河北初元食品有限公司、河北众帮生物科技有限 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/shijiazhuang/oem/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北合纵电子技术有限公司",
+   "scope_hint": "石家庄OEM公司有哪些？石家庄OEM公司排行榜：仁合益康集团有限公司、河北向阳电子集团有限公司、河北合纵电子技术有限公司、彤博士健康产业河北有限公司、源润保健用品、石家庄市北极人电器有限公司、多美斯、玄尊（河北）医疗科技有限公司、河北初元食品有限公司、河北众帮生物科技有限 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/shijiazhuang/oem/",
+   "bizline": "服务器/信创整机",
+   "keyword": "OEM-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "OEM-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北华博电子科技有限公司",
+   "scope_hint": "顺企网石家庄交换机厂家大全列表，包括河北华博电子科技有限公司、河北华天伟业技术有限公司、石家庄银峰科技有限公司、河北盛渤电子科技有限公司等在内的26家石家庄交换机厂家的地址电话法人代表和联系电话等信息。1页，当前显示第1页结果，按照产品多少和注册时间排名",
+   "source_url": "https://www.11467.com/shijiazhuang/search/8441.htm",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北盛渤电子科技有限公司",
+   "scope_hint": "顺企网石家庄交换机厂家大全列表，包括河北华博电子科技有限公司、河北华天伟业技术有限公司、石家庄银峰科技有限公司、河北盛渤电子科技有限公司等在内的26家石家庄交换机厂家的地址电话法人代表和联系电话等信息。1页，当前显示第1页结果，按照产品多少和注册时间排名",
+   "source_url": "https://www.11467.com/shijiazhuang/search/8441.htm",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北智联通信设备有限公司",
+   "scope_hint": "在 交换机生产制造 方面，北京科工建业与\"河北智联通信设备有限公司\"等多家技术企业达成工艺合作，通过引入高效能端口测试系统和自动化装配线，实现了从主板焊接、外壳注塑到整机老化检测的全程质量控制。每一台交换机出厂前均通过72小时稳定性测试，确保在企业级网络和工业场景中的 ...",
+   "source_url": "https://www.sohu.com/a/1002931587_122636209",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "石家庄交换机公司",
+   "scope_hint": "石家庄交换机公司有哪些？ 石家庄交换机公司名录：远东通信、河北华讯科技、河北敏行电子科技有限公司、石家庄中信通广电子网络有限公司等。 榜单覆盖电话交换机、通信技术、Switch、系统工程、系统集成等多个领域。",
+   "source_url": "https://www.jobui.com/rank/company/view/shijiazhuang/jiaohuanji/",
+   "bizline": "工业通信",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "河北敏行电子科技有限公司",
+   "scope_hint": "石家庄交换机公司有哪些？ 石家庄交换机公司名录：远东通信、河北华讯科技、河北敏行电子科技有限公司、石家庄中信通广电子网络有限公司等。 榜单覆盖电话交换机、通信技术、Switch、系统工程、系统集成等多个领域。",
+   "source_url": "https://www.jobui.com/rank/company/view/shijiazhuang/jiaohuanji/",
+   "bizline": "工业通信",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津中芯智博科技有限公司",
+   "scope_hint": "天津中芯智博科技有限公司：工业控制机柜、AE机箱、户外机柜、服务器机柜、通信机柜、精密配电列头柜、封闭冷通道、动环监控、空调系统及非标钣金定制。",
+   "source_url": "https://zbocube.cn/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津都腾电子科技有限公司",
+   "scope_hint": "G系列网络服务器机柜 K3/KD系列鼎极网络服务器机柜 BV系列广电机柜 W2/WK/ZH系列挂墙机柜 TE系列网络机柜 OR/CR系列开放式机架 DR系列数据机架 CC系列控制柜 CB系列电子控制箱 VA系列网络交换箱",
+   "source_url": "http://www.tjdttoten.com/index.php",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津图腾合创科技有限公司",
+   "scope_hint": "PF图腾冷通道机柜 G系列网络服务器机柜 K3系列网络服务器机柜 BV系列广电机柜 W2/WK/ZH系列挂墙机柜 TE系列网络机柜 OR/CR系列开放式机架 DR系列数据机架 CC系列控制柜 CB系列电子控制箱 VA系列网络交换箱 CT系列操作台 TC温控单元 KVM切换器 PDU电源分配单元 TOTEN机柜 ...",
+   "source_url": "http://www.tjtoten.com.cn/indexny.asp",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津睿隆电子机箱有限公司",
+   "scope_hint": "天津睿隆电子机箱有限公司专注钣金机箱机柜加工、CNC加工十年，有丰富的生产经验，团队技术力量雄厚。主要产品有网络机柜、服务器机柜、型材机柜、工业控制柜、控制箱、加厚机箱、电力屏柜、控制台、电视墙、分纤箱、通信机柜、不锈钢壳体、非标准机柜等相关产品及配件。",
+   "source_url": "http://tjrldz.cn/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津鑫华创威电子设备有限公司",
+   "scope_hint": "天津鑫华创威电子设备有限公司注册于天津市宝坻区经济开发区，是专业生产机箱、机柜、操作台、OEM定制钣金件、铝型材拼装结构及机箱机柜附件的厂商，本公司是从设计、生产、销售于一体的整体解决方案供应商，并为客户设计生产加工过程中的一系列优化 ...",
+   "source_url": "http://www.xinhuacw.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "天津信升达金属制品有限公司",
+   "scope_hint": "天津信升达金属制品有限公司是机柜监控台冷风通道建设等产品专业生产加工的公司。拥有质控人员和熟练工人，在规范的而且严密的企业管理下，我产品无论从设计生产、销售和服务的任何一个环节，具备稳定可靠的质量放心公司本着发展自身和客户事业的原则，多年来坚持\"追求品质、不断创新 ...",
+   "source_url": "http://www.tjxsdjg.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-14",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-14 13:17"
    }
   }
  ]
