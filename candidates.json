@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 13:17:34",
+ "generated_at": "2026-12-15 19:02:58",
  "source": "duckduckgo",
- "count": 222,
- "new_count": 17,
- "pages_used": 71,
+ "count": 228,
+ "new_count": 6,
+ "pages_used": 59,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -6208,6 +6208,174 @@
      "reason": "来源页面可访问，双源佐证"
     },
     "checked_at": "2026-12-14 13:17"
+   }
+  },
+  {
+   "name": "北京世云科技有限公司",
+   "scope_hint": "定制开发 更多＞＞ CUSTOMIZED 公司拥有近300多人规模研发团队，当前从硬件方案评估到硬件设计实施均可完全配合客户定制化需求。 以ODM/OEM/JDM模式与品牌商进行合作，为其提供交换机、路由器、光网络产品、无线产品、服务器等设备的研发和制造服务。",
+   "source_url": "http://bjshiyun.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "公开页面未检索到注销/吊销信息"
+    },
+    "d": {
+     "pass": false,
+     "reason": "公司页面无法访问，双源佐证不足"
+    },
+    "checked_at": "2026-12-15 19:02"
+   }
+  },
+  {
+   "name": "北京天宇海兴科技有限公司",
+   "scope_hint": "北京天宇海兴科技有限公司是中关村的技术企业，生产销售SR650联想服务器,R740戴尔服务器,NF5280M5浪潮服务器等产品，欢迎来电咨询!",
+   "source_url": "http://www.skyibm.com/",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-15 19:02"
+   }
+  },
+  {
+   "name": "河北矩阵网络安全技术有限公司",
+   "scope_hint": "河北矩阵网络安全技术有限公司成立于2019年11月19日，注册地位于石家庄高新区裕华东路455号9号楼石家庄国际人才城401-1，法定代表人为赵欢欢。经营范围包括一般项目：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广;安全咨询服务;网络设备销售;通讯设备销售;计算机软硬件及辅助 ...",
+   "source_url": "https://aiqicha.baidu.com/company_detail_26909409906799",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用-摘要",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用-摘要",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-15 19:02"
+   }
+  },
+  {
+   "name": "河北odm公司",
+   "scope_hint": "河北ODM公司有哪些？河北ODM公司名录：欧伏电气、唐山梦牌瓷业有限公司、百斯图工具制造有限公司、石家庄奥非特进出口有限公司、北京可亚鑫德食品有限公司邯郸分公司、中船重工双威智能装备有限公司、远东梧集科技（河北）有限公司、河北德科诺家居科技集团有限公司、三河市坤方电子技术 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/hebei/odm/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-15 19:02"
+   }
+  },
+  {
+   "name": "河北网络安全公司",
+   "scope_hint": "找到 51 条河北网络安全公司名单， 名录按近一年人气排序， 今日上榜只统计Top1000上榜企业， 都是真实用户浏览，公司达到一定热度才能上榜， 榜单每天更新， 河北网络安全公司头部企业：中国大唐集团数字科技有限公司、中农华开唐山科技有限公司、赛克普泰、博士林科技、河北省电子认证 ...",
+   "source_url": "https://www.jobui.com/rank/company/view/hebei/wangluoanquan/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": false,
+     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "页面可访问，未见注销/吊销字样"
+    },
+    "d": {
+     "pass": true,
+     "reason": "来源页面可访问，双源佐证"
+    },
+    "checked_at": "2026-12-15 19:02"
+   }
+  },
+  {
+   "name": "沃思信安 (北京)信息技术有限公司",
+   "scope_hint": "沃思信安是位于深圳的网络安全硬件厂家，12年来专业研发网络安全产品生产对应的网络安全设备，提供软防火墙、上网行为 ...",
+   "source_url": "https://www.wosinet.com/",
+   "bizline": "网络安全",
+   "keyword": "通用",
+   "first_seen": "2026-12-15",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-15 19:02"
    }
   }
  ]
