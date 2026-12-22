@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 05:01:22",
+ "generated_at": "2026-12-22 06:03:42",
  "source": "duckduckgo",
- "count": 193,
+ "count": 190,
  "new_count": 0,
- "pages_used": 38,
+ "pages_used": 51,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,90 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北冠能石油机械制造有限公司",
-   "scope_hint": "下载 智联APP 和我聊聊吧 立即投递 收藏 工艺工程师 7000-14000元 工艺设计 装配工艺 焊接工艺 机加工艺 唐山·玉田县·孤树镇 5-10年 大专 河北冠能石油机械制造有限公司 民营 300-499人 通用设备制造 张女士·HR 6小时内回复可能性大 立即沟通",
-   "source_url": "https://www.zhaopin.com/sou/jl532/kwBNIO4UITSLT0MNG8/p2",
-   "bizline": "",
-   "keyword": "招聘-通用-摘要",
-   "first_seen": "2026-11-22",
-   "source_tag": "招聘-通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "来源页面可访问，双源佐证"
-    },
-    "checked_at": "2026-11-22 05:55"
-   }
-  },
-  {
-   "name": "智造基地（河北）有限公司",
-   "scope_hint": "工艺工程师 8000-10000元 【智造基地（河北）有限公司】 发布时间：2026-09-27 浏览量：226 工作地域：河北省 职位类别：工程技术人员 学历要求：本科 招聘人数： 5人 实习期工资待遇： 6000-8000元 转正后工资待遇： 8000-10000元",
-   "source_url": "https://career.hebut.edu.cn/correcruit/content/id/81335.html",
-   "bizline": "",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-22",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-22 05:55"
-   }
-  },
-  {
-   "name": "天津）综合能源规划设计有限公司",
-   "scope_hint": "结构工程师 7-10k 本科 4-5年 天津-东丽区 工作职责： 1、负责电力工程、新能源发电工程，结构设计、校核、审核等相关工作； 2、负责完成与相关专业间提资等技术配合工作； 3、参 赢润（天津）综合能源规划设计有限公司 1-50人 立即沟通 投递简历 11-22",
-   "source_url": "https://www.zhupinhr.com/zhaopin/tianjin-f342-c82/",
-   "bizline": "",
-   "keyword": "招聘-通用-摘要",
-   "first_seen": "2026-11-22",
-   "source_tag": "招聘-通用-摘要",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-22 05:55"
    }
   },
   {
