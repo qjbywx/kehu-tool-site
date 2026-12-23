@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 06:03:42",
+ "generated_at": "2026-12-23 05:27:34",
  "source": "duckduckgo",
- "count": 190,
- "new_count": 0,
- "pages_used": 51,
+ "count": 185,
+ "new_count": 1,
+ "pages_used": 53,
  "candidates": [
   {
    "name": "北京金品高端科技有限公司",
@@ -300,174 +300,6 @@
      "reason": "官网信息不足，双源佐证不充分"
     },
     "checked_at": "2026-08-30 17:06"
-   }
-  },
-  {
-   "name": "河北立正机电设备有限公司",
-   "scope_hint": "DMTC-数控车床,立式车削中心,大型龙门加工中心,河北立正机电设备有限公司",
-   "source_url": "http://www.lizhengjidian.com/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-23 06:43"
-   }
-  },
-  {
-   "name": "河北鹏凯机械设备制造有限公司",
-   "scope_hint": "河北鹏凯机械设备制造有限公司坐落于文明古城河北保定市，是一家集生产、研发、营销和技术服务为一体的生产厂家。公司拥有一支优秀的工程技术人员和高素质的员工队伍，技术力量雄厚，设备精良，生产工艺先进，质量体系健全。近年来公司不断开发创新，让产品多样化，以满足不同市场的 ...",
-   "source_url": "http://www.pengkaijixie.com/guanyupengkai/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "公开页面未检索到注销/吊销信息"
-    },
-    "d": {
-     "pass": false,
-     "reason": "公司页面无法访问，双源佐证不足"
-    },
-    "checked_at": "2026-11-23 06:42"
-   }
-  },
-  {
-   "name": "阿里巴巴公司",
-   "scope_hint": "阿里巴巴为您找到5004条关于河北机加工生产商的工商注册年份、员工人数、年营业额、信用记录、主营产品、相关河北机加工产品的供求信息、交易记录等企业详情。",
-   "source_url": "https://www.1688.com/gongsi/-BAD3B1B1BBFABCD3B9A4.html",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "页面可访问，未见注销/吊销字样"
-    },
-    "d": {
-     "pass": true,
-     "reason": "来源页面可访问，双源佐证"
-    },
-    "checked_at": "2026-11-23 06:42"
-   }
-  },
-  {
-   "name": "河北达普机械有限公司",
-   "scope_hint": "NW系列六角网机 DP25-63钢板网冲剪机 格宾网|石笼网机 CS-B型单股刺绳机 全自动勾花网机|高速款 冷轧带肋钢筋机在线调直机组 河北达普机械有限公司致力于金属丝网加工机械的设计、研发、生产和销售。 公司拥有25年行业经验，跟根据客户需求提供一站式解决 ...",
-   "source_url": "https://gb.dapumachinery.com/",
-   "bizline": "网络安全",
-   "keyword": "通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-23 06:42"
-   }
-  },
-  {
-   "name": "河北嵌入式工控公司",
-   "scope_hint": "智联招聘为您推荐河北嵌入式工控公司2026年最新相关岗位招聘信息,所有岗位均为2025年真实准确的招聘信息及公司简介,帮助求职者更好更快更全面地了解招聘信息。",
-   "source_url": "https://m.zhaopin.com/zhaopin/2045398c21304acc90c0a983d304bf6c/",
-   "bizline": "工业通信",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": false,
-     "reason": "名称缺少法定全称后缀（有限公司/集团等），疑似不完整"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-23 06:42"
-   }
-  },
-  {
-   "name": "河北德高科技有限公司",
-   "scope_hint": "河北德高科技有限公司石家庄招聘嵌入式软件开发岗位，薪资10-20k,河北德高科技有限公司公司规模50-99人,岗位要求本科学历，3-5年相关经验，加入河北德高科技有限公司共同成长。立即在猎聘投递简历，祝你顺利获得河北德高科技有限公司嵌入式软件开发职位!",
-   "source_url": "https://www.liepin.com/job/1984056247.shtml",
-   "bizline": "工业通信",
-   "keyword": "招聘-通用",
-   "first_seen": "2026-11-23",
-   "source_tag": "招聘-通用",
-   "verify": {
-    "b": {
-     "pass": true,
-     "reason": "名称含法定全称后缀"
-    },
-    "e": {
-     "pass": true,
-     "reason": "名称/简介含研产关键词"
-    },
-    "a": {
-     "pass": true,
-     "reason": "官网/页面可访问，未见注销字样，含经营信息"
-    },
-    "d": {
-     "pass": true,
-     "reason": "搜索/名录来源 + 公司页面双源佐证"
-    },
-    "checked_at": "2026-11-23 06:42"
    }
   },
   {
@@ -5312,6 +5144,34 @@
      "reason": "公司页面无法访问，双源佐证不足"
     },
     "checked_at": "2026-12-20 04:20"
+   }
+  },
+  {
+   "name": "天津拓普特科技有限公司",
+   "scope_hint": "TS-910系列工业级串口设备联网服务器内嵌高性能嵌入式微处理器，运行实时操作系统，保证了高速数据传输的可靠性和实时性，完整TCP/IP协议栈支持，可实现工业以太网和串行设备的无缝整合。",
+   "source_url": "http://59.110.39.133:3000/product/details/209",
+   "bizline": "服务器/信创整机",
+   "keyword": "通用",
+   "first_seen": "2026-12-23",
+   "source_tag": "通用",
+   "verify": {
+    "b": {
+     "pass": true,
+     "reason": "名称含法定全称后缀"
+    },
+    "e": {
+     "pass": true,
+     "reason": "名称/简介含研产关键词"
+    },
+    "a": {
+     "pass": true,
+     "reason": "官网/页面可访问，未见注销字样，含经营信息"
+    },
+    "d": {
+     "pass": true,
+     "reason": "搜索/名录来源 + 公司页面双源佐证"
+    },
+    "checked_at": "2026-12-23 05:27"
    }
   }
  ]
